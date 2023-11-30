@@ -9,8 +9,7 @@ Within this wiki page there are various documents that will provide information 
 
 ## Contents
 
-
-## Team Roles of Contributors to TBC's Open Source Mapping Application
+## Team Roles
 
 | Name & Github Profile  | Email Contact  | Role Within Project|
 | ------------- | ------------- | ------------- |
