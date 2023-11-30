@@ -18,3 +18,9 @@ Within this wiki page there are various documents that will provide information 
 |Gaetano Archer **(https://github.com/GDoesCode)**|**5archg31@solent.ac.uk**|Software Tester|
 |Josh Clark **(https://github.com/JoshC98)**|**5clarj31@solent.ac.uk**| Cloud Solution and Deployment for Mapping Application|
 |Jacob Shattock **(https://github.com/jacob-shattock-solent)**|**5shatj38@solent.ac.uk**|Monitoring of Mapping Application|
+
+## Technologies Used for this project.
+* To host the application and store the database that supported our application, we utilised Microsoft Azure cloud solutions to host and store our application and database.
+* Our database technology was MySQL.
+* Languages that were used were Node, JavaScript, HTML, CSS and MySQL.
+* Collaboration technologies that were utilised was Microsoft Teams for voice and text communication with the team, the team also utilised GitHub for code collaboration work, visualising project and workflows and finally for wiki documentation of our application.
