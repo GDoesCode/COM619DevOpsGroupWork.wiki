@@ -10,6 +10,7 @@ Within this wiki page there are various documents that will provide information 
 * Application's project Kanban workflow
 
 ## Contents
+* [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
 
 ## Team Roles
 
