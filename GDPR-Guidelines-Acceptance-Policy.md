@@ -1,6 +1,6 @@
-Welcome to TBC's Open-Source Mapping Application! We want to ensure you that you understand and agree to our application’s data protection practises that adhere to GDPR guidelines on how our Mapping application collects, use, disclose and protects your personal data while you use our application.
+Welcome to NodeNinja's Open-Source Mapping Application! We want to ensure you that you understand and agree to our application’s data protection practises that adhere to GDPR guidelines on how our Mapping application collects, use, disclose and protects your personal data while you use our application.
 
-This project is Open-Source and may involve collaboration and contribution from the community, external developers may have access to this project but at Team TBC we are committed to protect our user’s personal data and maintain high data protection standards.
+This project is Open-Source and may involve collaboration and contribution from the community, external developers may have access to this project but at Team NodeNinjas we are committed to protect our user’s personal data and maintain high data protection standards.
 
 ### Data Collection
 We collect and process personal data including Users saved Points of interests, GPS Location, Login Details and Cookies for the sole purpose of providing you with our applications mapping services. 
@@ -29,5 +29,5 @@ Over time the team may update this GDPR Acceptance Policy to reflect any changes
 
 If you have any questions, concerns or requests related to your personal data and our GDPR guidelines, please email our assigned Data Protection Officer Danny Agha at **5aghad30@solent.ac.uk** with your enquiries or concerns.
 
-### GDPR Guidelines Acceptance Policy Last Reviewed: 01/12/2023
+### GDPR Guidelines Acceptance Policy Last Reviewed: 03/12/2023
 
