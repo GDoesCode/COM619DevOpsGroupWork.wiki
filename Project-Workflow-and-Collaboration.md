@@ -9,8 +9,11 @@ Within our project we utilised two Kanban boards. One Kanban board which was our
 Alongside our Main Kanban Project Task Board, we utilised a simple Kanban board that just had 3 sections To Do, In Progress and Done, we utilised this requirements board just to keep up with the progress off each project requirement that was stated in the assessment brief in this project, nearing the deadline of this project, project manager Danny Agha started implementing priority on each project requirement to make sure the team was building the 
 best and near completion off the application closer to the deadline.
 
-###[Requirements Task Board](https://github.com/users/GDoesCode/projects/2/views/1)
+### [Requirements Task Board](https://github.com/users/GDoesCode/projects/2/views/1)
 
+## Collaboration work
+
+At NodeNinjas alongside using GitHub to visualise the flow of our projects through Kanban boards, we also utilised GitHub for collaboration on the project and application itself.
 
 
 
