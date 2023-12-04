@@ -1,4 +1,4 @@
-Welcome to NodeNinja's Open-Source Mapping Application! We want to ensure you that you understand and agree to our application’s data protection practises that adhere to GDPR guidelines on how our Mapping application collects, use, disclose and protects your personal data while you use our application.
+Welcome to NodeNinjas's Open-Source Mapping Application! We want to ensure you that you understand and agree to our application’s data protection practises that adhere to GDPR guidelines on how our Mapping application collects, use, disclose and protects your personal data while you use our application.
 
 This project is Open-Source and may involve collaboration and contribution from the community, external developers may have access to this project but at Team NodeNinjas we are committed to protect our user’s personal data and maintain high data protection standards.
 
