@@ -1,6 +1,6 @@
-# Open Source Mapping Application Home Page
+# Team NodeNinjas's Open Source Mapping Application Home Page
 
-Welcome to the Wiki Documentation Page for Team NodeNinja's Open Source Mapping Application.
+Welcome to the Wiki Documentation Page for Team NodeNinjas's Open Source Mapping Application.
 
 Within this wiki page there are various documents that will provide information about the Mapping Application.
 * The Technology stack that was used within the project to develop, test and monitor this application
