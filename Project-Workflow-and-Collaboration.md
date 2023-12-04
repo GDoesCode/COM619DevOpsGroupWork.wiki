@@ -13,7 +13,9 @@ best and near completion off the application closer to the deadline.
 
 ## Collaboration work
 
-At NodeNinjas alongside using GitHub to visualise the flow of our projects through Kanban boards, we also utilised GitHub for collaboration on the project and application itself.
+At NodeNinjas alongside using GitHub to visualise the flow of our projects through Kanban boards, we also utilised GitHub for collaboration on the project and the application code itself.
+
+
 
 
 
