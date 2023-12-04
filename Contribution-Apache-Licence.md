@@ -1,0 +1,1 @@
+Contributors that contribute work in any form to NodeNinjas Open-Source Mapping Application are covered by the terms and conditions within the Apache Licence 2.0 Document which can be viewed below, any contributors are covered only by the Apache Licence 2.0 document and no other additional or external terms and conditions that are not covered in the Apache Licence 2.0 Document.
