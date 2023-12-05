@@ -5,6 +5,44 @@
 * Choice of IDE is up to personal preference but here at NodeNinjas we utilised [Visual Studio Code](https://code.visualstudio.com/download) for development
 
 ## How to run the application on Azure
-* Install Open SSL, MySQL, Docker and Node using 'sudo yum install <package>'
-* Follow the instructions in the repository on how to run each component
+* All below packages must first be installed and correctly set up.
+* To set up Open SSL:
+    - Run 'sudo yum install libssl-dev' to install the OpenSSL software
+    - Generate a private key with 'openssl genrsa -out key.pem'
+    - Generate a Certificate Service Request (CSR) with 'openssl req -new -key key.pem -out csr.pem'
+    - Generate Certificate with 'openssl x509 -req -days 9999 -in csr.pem -signkey key.pem -out cert.pem'
+    - With the .pem files in the main project directory, the webapp can be run. Access with https:// prefix on port 8080
+* To Set up MySQL:
+    - Run the following commands in the command line to install and enable MySQL:
+        - sudo yum install mysql-shell
+        - sudo dnf install mysql-server
+        - sudo system start mysql
+        - sudo systemctl enable mysqld
+
+    -Check mysql is running with 'service mysqld status'
+    -Run the install script and create a high level password with 'sudo mysql_secure_installation'
+    -MySQL must now be set up further by following these steps:
+        - sudo mysql -p
+        - [Enter password]
+        - ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<password>'
+
+    - Once MySQL is set up, follow the next steps to set up the database:
+        - sudo mysql -p
+        - [Enter password]
+        - CREATE DATABASE IF NOT EXISTS pointsofinterest;
+        - USE pointsofinterest;
+        - ALTER TABLE pointsofinterest MODIFY COLUMN lat varchar(32);
+        - ALTER TABLE pointsofinterest MODIFY COLUMN lon varchar(32);
+        - ALTER TABLE poi_users MODIFY COLUMN username varchar(32);
+        - ALTER TABLE poi_users MODIFY COLUMN password varchar(32);
+        - ALTER TABLE poi_users ADD isAdmin varchar(32);
+        - FLUSH PRIVILEGES;
+        - CREATE DATABASE IF NOT EXISTS sessions;
+        - USE sessions;
+        - SHOW DATABASES; (points of interest and sessions database should appear here)
+        - FLUSH PRIVILEGES;
+
+    - To add the pointsofinterest and sessions databases to MySql go to the <project>/database directory and run:
+        - sudo mysql -u root -p pointsofinterest < pointsofinterest.sql
+        - sudo mysql -u root -p sessions < session.sql
 * Once the setup is complete, run 'node app.mjs'
