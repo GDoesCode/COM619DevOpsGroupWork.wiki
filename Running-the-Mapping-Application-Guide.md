@@ -18,14 +18,14 @@
         - sudo dnf install mysql-server
         - sudo system start mysql
         - sudo systemctl enable mysqld
-
-    -Check mysql is running with 'service mysqld status'
-    -Run the install script and create a high level password with 'sudo mysql_secure_installation'
+    -Check mysql is running:
+        - service mysqld status
+    -Run the install script and create a high level password:
+        - sudo mysql_secure_installation
     -MySQL must now be set up further by following these steps:
         - sudo mysql -p
         - [Enter password]
         - ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<password>'
-
     - Once MySQL is set up, follow the next steps to set up the database:
         - sudo mysql -p
         - [Enter password]
@@ -41,7 +41,6 @@
         - USE sessions;
         - SHOW DATABASES; (points of interest and sessions database should appear here)
         - FLUSH PRIVILEGES;
-
     - To add the pointsofinterest and sessions databases to MySql go to the <project>/database directory and run:
         - sudo mysql -u root -p pointsofinterest < pointsofinterest.sql
         - sudo mysql -u root -p sessions < session.sql
