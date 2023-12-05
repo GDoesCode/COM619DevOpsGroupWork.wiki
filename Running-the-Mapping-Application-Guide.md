@@ -7,3 +7,4 @@
 ## How to run the application on Azure
 * Install Open SSL, MySQL, Docker and Node using 'sudo yum install <package>'
 * Follow the instructions in the repository on how to run each component
+* Once the setup is complete, run 'node app.mjs'
