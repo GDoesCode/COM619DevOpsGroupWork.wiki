@@ -13,6 +13,7 @@ Within this wiki page there are various documents that will provide information 
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
 * [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
 * [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
+* [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 
 ## Team Roles
 
@@ -29,4 +30,4 @@ Within this wiki page there are various documents that will provide information 
 * Our database technology was MySQL.
 * Languages that were used were Node, JavaScript, HTML, CSS and MySQL.
 * Collaboration technologies that were utilised was Microsoft Teams for voice and text communication with the team, the team also utilised GitHub for code collaboration work, visualising project and workflows and finally for wiki documentation of our application.
-* For integration and unit testing utilised Selenium Web driver and Selenium IDE, for mobile UAT testing used personal mobile devices and Android Studio Emulator.
+* For integration and unit testing utilised Selenium Web driver and Selenium IDE, for mobile UAT testing used personal mobile devices.
