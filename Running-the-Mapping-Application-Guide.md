@@ -14,6 +14,9 @@
 * Change to the newly cloned directory:
     - cd COM619DevOpsGroupWork
 
+* Install Node.js:
+    - yum install npm
+
 * To set up Open SSL:
     - Run 'sudo yum install libssl-dev' to install the OpenSSL software
     - Generate a private key with 'openssl genrsa -out key.pem'
