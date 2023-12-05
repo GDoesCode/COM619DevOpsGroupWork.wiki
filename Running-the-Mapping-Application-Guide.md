@@ -15,7 +15,7 @@
     - cd COM619DevOpsGroupWork
 
 * Install Node.js:
-    - yum install npm
+    - sudo yum install npm
 
 * To set up Open SSL:
     - Run 'sudo yum install libssl-dev' to install the OpenSSL software
