@@ -12,6 +12,7 @@ Within this wiki page there are various documents that will provide information 
 ## Contents
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
 * [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
+* [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
 
 ## Team Roles
 
