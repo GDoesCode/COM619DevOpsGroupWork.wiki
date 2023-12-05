@@ -12,6 +12,7 @@
     - Generate a Certificate Service Request (CSR) with 'openssl req -new -key key.pem -out csr.pem'
     - Generate Certificate with 'openssl x509 -req -days 9999 -in csr.pem -signkey key.pem -out cert.pem'
     - With the .pem files in the main project directory, the webapp can be run. Access with https:// prefix on port 8080
+
 * To Set up MySQL:
     - Run the following commands in the command line to install and enable MySQL:
         - sudo yum install mysql-shell
