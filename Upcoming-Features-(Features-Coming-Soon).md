@@ -10,6 +10,5 @@ We at NodeNinjas are looking at improving our development, testing and deploymen
 
 ## Mobile Application
 
-At NodeNinjas we are looking at developing a standalone mobile application which will allow our users to seamlessly create and upload POIs(Points Of interests) using their gps location from there mobile 
+At NodeNinjas we are looking at developing a standalone mobile application which will allow our users to seamlessly create and upload POIs(Points Of interests) using their GPS location from there personal mobile devices. Alongside that functionality we are hoping with a standalone mobile application that we can provide our users with a better and improved responsive front end and improved user experience.
 
-At NodeNinjas we are looking at developing a standalone mobile application that will handle a mobile view of the Open Source Mapping Application and will also handle 
