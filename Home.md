@@ -15,6 +15,9 @@ Within this wiki page there are various documents that will provide information 
 * [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
 * [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 
+## Feature List & Feature Information
+* [Upcoming Features (Features Coming Soon)](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Upcoming-Features-(Features-Coming-Soon))
+
 ## Team Roles
 
 | Name & Github Profile  | Email Contact  | Role Within Project|
