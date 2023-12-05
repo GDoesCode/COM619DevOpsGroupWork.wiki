@@ -26,7 +26,7 @@
     - MySQL must now be set up further by following these steps:
         - sudo mysql -p
         - [Enter password]
-        - ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<password>'
+        - ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY <password>
     - Once MySQL is set up, follow the next steps to set up the database:
         - sudo mysql -p
         - [Enter password]
