@@ -57,3 +57,9 @@
         - sudo mysql -u root -p pointsofinterest < pointsofinterest.sql
         - sudo mysql -u root -p sessions < session.sql
 * Once the setup is complete, run 'node app.mjs'
+
+You will be prompted with a message stating that the server and the MySQL database are working successfully.
+
+![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/7141946e-b4e7-429c-93a4-c49d3c5a4808)
+
+After the server and database have been successfully setup and running on your Azure Virtual Machine you can then view the application by going to your Azure DNS Name on port :8080. **"Your Azure DNS Name:8080"**
