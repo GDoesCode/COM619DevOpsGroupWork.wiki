@@ -18,11 +18,11 @@
         - sudo dnf install mysql-server
         - sudo system start mysql
         - sudo systemctl enable mysqld
-    -Check mysql is running:
+    - Check mysql is running:
         - service mysqld status
-    -Run the install script and create a high level password:
+    - Run the install script and create a high level password:
         - sudo mysql_secure_installation
-    -MySQL must now be set up further by following these steps:
+    - MySQL must now be set up further by following these steps:
         - sudo mysql -p
         - [Enter password]
         - ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<password>'
