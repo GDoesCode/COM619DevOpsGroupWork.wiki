@@ -5,7 +5,15 @@
 * Choice of IDE is up to personal preference but here at NodeNinjas we utilised [Visual Studio Code](https://code.visualstudio.com/download) for development
 
 ## How to run the application on Azure
-* All below packages must first be installed and correctly set up.
+* All below packages must first be installed and correctly set up. The commands are to be run on the azure command line.
+
+* Install git and clone the repository:
+    - sudo yum install git
+    - git clone https://github.com/GDoesCode/COM619DevOpsGroupWork.git
+
+* Change to the newly cloned directory:
+    - cd COM619DevOpsGroupWork
+
 * To set up Open SSL:
     - Run 'sudo yum install libssl-dev' to install the OpenSSL software
     - Generate a private key with 'openssl genrsa -out key.pem'
