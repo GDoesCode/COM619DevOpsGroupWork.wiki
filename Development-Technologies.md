@@ -18,7 +18,7 @@ NodeJS is an open source server environment that is cross-platform and free to u
 This technology eliminates the waiting when handling file requests as it uses asynchronous programming which means that it doesn't have to wait for one task to be fully carried out before starting the next which makes it very time and memory efficient.
 
 
-## JavaScript vs JSP
+# JavaScript vs JSP
 
 As a group we decided that using JavaScript with NodeJS would be a better option than JSP due to a better understanding and experience of the JavaScript in the development and also due to it's many advantages from a technology point of view. 
 
