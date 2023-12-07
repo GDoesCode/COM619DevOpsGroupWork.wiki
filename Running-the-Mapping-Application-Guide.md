@@ -60,6 +60,18 @@
 
 You will be prompted with a message stating that the server and the MySQL database are working successfully.
 
+## How to run the application in Docker
+* Follow the steps to run the application within Azure
+
+* Initialise MySql in Docker:
+    - sudo docker pull mysql/mysql-server:latest
+
+* Build the docker application:
+    - docker build . -t com619 --network=host
+
+* Run the docker application:
+    - sudo docker run -p 8080:8080 -d com619
+
 ![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/7141946e-b4e7-429c-93a4-c49d3c5a4808)
 
 After the server and database have been successfully setup and running on your Azure Virtual Machine you can then view the application by going to your Azure DNS Name on port :8080. **"Your Azure DNS Name:8080"**
