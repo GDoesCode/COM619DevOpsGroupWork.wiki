@@ -25,7 +25,7 @@ Within this wiki page there are various documents that will provide information 
 | Danial "**Danny**" Agha **(https://github.com/DAghaSolent)** |**5aghad30@solent.ac.uk**|Project Manager, Development Support, Software Testing and Documentation|
 |Muhammad "**Ahub**" Sajid **(https://github.com/AhubSajid)**|**5shaim26@solent.ac.uk**|Lead Developer|
 |Gaetano Archer **(https://github.com/GDoesCode)**|**5archg31@solent.ac.uk**|Software Tester|
-|Josh Clark **(https://github.com/JoshC98)**|**5clarj31@solent.ac.uk**| Cloud Solution and Deployment for Mapping Application|
+|Josh Clarke **(https://github.com/JoshC98)**|**5clarj31@solent.ac.uk**| Cloud Solution and Deployment for Mapping Application|
 |Jacob Shattock **(https://github.com/jacob-shattock-solent)**|**5shatj38@solent.ac.uk**|Monitoring of Mapping Application|
 
 ## Technologies Used for this project.
