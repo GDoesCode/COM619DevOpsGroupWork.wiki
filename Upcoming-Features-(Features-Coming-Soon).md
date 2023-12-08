@@ -18,6 +18,6 @@ We are looking to utilise Swagger to enhance our development experience for our 
 
 ## Interested in Contributing?
 
-If you are interested in contributing and assisting us with any of these upcoming features for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk.** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
+If you are interested in contributing and assisting us with any of these upcoming features for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
 
 
