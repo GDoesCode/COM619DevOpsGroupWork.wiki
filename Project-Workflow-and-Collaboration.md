@@ -27,7 +27,14 @@ Pull requests were utilised to optimise seamless collaboration when developing a
 
 For any pull requests that were not causing any change to our main default Application branch we decided to no place rules or restrictions, thus allowing us easily and no hassle involved to update our branches with any changes for seamless and effective collaboration when developing and testing the application.
 
-However we did enforce 
+However we did enforce pull requests to be reviewed before merging if they involved merging into the Application branch forcing changes to that branch, this was to make sure that any changes to our Application default branch were reviewed properly so that we are incrementally improving the application instead of breaking it.
+
+![Reviewing Pull Requests into Application Branch](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/9dffafe6-981d-403c-9f6c-d6212c87ce05)
+This image shows the rules that we set in place where where pull requests going to the matching branch which is the Application branch must be approved before they can be merged.
+
+It was the team's responsibility to look at fixing any merge conflicts that arose whilst attempting to pull request from any branch.
+
+
 
 
 
