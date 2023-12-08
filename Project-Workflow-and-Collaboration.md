@@ -17,9 +17,16 @@ At NodeNinjas alongside using GitHub to visualise the flow of our projects throu
 
 Within the Mapping Application Repository we had a branch called "Application" which was the default main branch that housed our running and working Mapping Application. We then created and utilised individual branches for any developmental or operational tasks that were being undertaken for the application within this project. 
 
-![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/8a6feae0-c31a-421a-9440-e3f21844a179)
+![Branch Images](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/accd0a81-ba82-4e8c-9760-e4957ad8757c)
 
-For example in the image above a branch called DannyTestBranch was created by our Software Tester Danny Agha to use to create his tests so he could test the team's Mapping Application.
+For example in this image above you have the Application Branch which is the default branch, and you have the various branches that the team works on such as Danny's Test branch which was used to build his tests case when testing the application. 
+
+When a developed feature or functionality has been successfully developed, completed and working, the team would do a pull request from that branch and merge it to Application branch so that the default branch that holds our application will have that new functionality added to it
+
+
+and working, the team would do a 
+
+When a feature or functionality was successfully completed and working we would merge their changes 
 
 
 
