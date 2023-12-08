@@ -25,7 +25,9 @@ When a developed feature or functionality has been successfully developed, compl
 
 Pull requests were utilised to optimise seamless collaboration when developing and testing new functionality, our testers were able to create pull requests on the developers branch to merge their changes with their testing branches so that their testing branches are up to date with the application's new functionality ready for them to test it.
 
-Although we were not able to implement a Continuous Integration/ Continuous 
+For any pull requests that were not causing any change to our main default Application branch we decided to no place rules or restrictions, thus allowing us easily and no hassle involved to update our branches with any changes for seamless and effective collaboration when developing and testing the application.
+
+However we did enforce 
 
 
 
