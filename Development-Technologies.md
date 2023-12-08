@@ -24,7 +24,7 @@ As a group we decided that using JavaScript with NodeJS would be a better option
 
 One of the main advantages of JavaScript is the simplicity and ease when developing large complex web applications. JavaScript is historically inherently fast as it can be used to build high-performance applications that can handle complex calculations and operations. As well as this, its ability to execute code on the client side also makes it faster than server-side languages such as JSP, reducing the time required for data transfer. 
 
-One disadvantage of 
+One disadvantage of JSP that swayed us from using it is the difficulty for developers to perform database connectivity
 
 
 
