@@ -34,6 +34,8 @@ This image shows the rules that we set in place where where pull requests going 
 
 It was the team's responsibility to look at fixing any merge conflicts that arose whilst attempting to pull request from any branch.
 
+For communication whilst collaboration we utilised Microsoft Teams to communicate day to day either by text or voice chat.
+
 
 
 
