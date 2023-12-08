@@ -21,7 +21,7 @@ Within the Mapping Application Repository we had a branch called "Application" w
 
 For example in this image above you have the Application Branch which is the default branch, and you have the various branches that the team works on such as Danny's Test branch which was used to build his tests case when testing the application. 
 
-When a developed feature or functionality has been successfully developed, completed and working, the team would do a pull request from that branch and merge it to Application branch so that the default branch that holds our application will have that new functionality added to it
+When a developed feature or functionality has been successfully developed, completed and working, the team would do a pull request from that branch and merge it into the Application branch so that the default branch that holds our application will have that new functionality added to it from the merged branch
 
 
 and working, the team would do a 
