@@ -21,13 +21,11 @@ Within the Mapping Application Repository we had a branch called "Application" w
 
 For example in this image above you have the Application Branch which is the default branch, and you have the various branches that the team works on such as Danny's Test branch which was used to build his tests case when testing the application. 
 
-When a developed feature or functionality has been successfully developed, completed and working, the team would do a pull request from that branch and merge it into the Application branch so that the default branch that holds our application will have that new functionality added to it from the merged branch
+When a developed feature or functionality has been successfully developed, completed and working, the team would do a pull request from that branch and merge it into the Application branch so that the default branch that holds our application will have that new developed functionality added to it from the merged branch. 
 
+Pull requests were utilised to optimise seamless collaboration when developing and testing new functionality, our testers were able to create pull requests on the developers branch to merge their changes with their testing branches so that their testing branches are up to date with the application's new functionality ready for them to test it.
 
-and working, the team would do a 
-
-When a feature or functionality was successfully completed and working we would merge their changes 
-
+Although we were not able to implement a Continuous Integration/ Continuous 
 
 
 
