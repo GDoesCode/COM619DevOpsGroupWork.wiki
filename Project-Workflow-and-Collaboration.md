@@ -40,16 +40,44 @@ Finally we had scrum sessions that were held every Thursday, where we would repo
 
 ## Following the Agile Methodology
 
-Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managing the sprints was the teams Scrum Master, Josh Clarke along with Project Manager / Product Owner, Danny Agha. 
+Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managing the sprints was the teams Project Manager / Product Owner, Danny Agha. along with Scrum Master, Josh Clarke.
 
-Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress on tickets in the task boards. The work discussed and worked on within each sprint was as follow:
+Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress on tickets in the task boards. The tasks discussed and worked on within each sprint was as follow:
 
 ### Sprint 1
-test
+The first task for the team was to get a basic application working locally, then handing it over to our deployment member to tweak it and get it up and running within Azure. Luckily, developer Muhammad already had a basic working application he'd created as part of another project. This included: Logged in user functionality, where a user can log in to edit or add a new point of interest; Users can search for and edit points of interest using the map feature embedded on the site. After being handed to Josh, he was in constant communication with Muhammad and Danny to discuss errors and possible bug's that occured.
+A working application was run up on Azure, which then allowed Josh to begin working on the next steps: Launching the application through Docker and adding OpenSSL to use a self signed certificate, enabling the application to run using HTTPS.
+Deployment through Docker and creating a HTTPS environment were completed during this sprint with only a couple of minor bugs that Muhammad was able to find and resolve quickly.
+
+#### Sprint 1 Additions:
+Basic working map application produced
+Logged in user functionality within the application
+Application deployed on Docker within Microsoft Azure
+Application deployed using OpenSSL, allowing it to use HTTPS
+
 
 ### Sprint 2
+Muhammad continued to work on the application during this sprint. He had converted the original SQLite database to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. This extra functionality was then passed to Josh who set up MySQL within the Microsoft Azure environment and was able to work closely with Muhammad and Danny to ensure the latest deployment version would work correctly. Any issues that occurred as a result of this new functionality were swiftly handled by Muhammad and Danny who worked together to fix the issues before pushing them up to Josh.
+
+While Muhammad and Josh were working on the application and deployment, Danny was working on getting the Selenium Webdriver up and running to test the front end functionailty of the application autonomously.
+
+#### Sprint 2 Additions:
+Session based login system added to the application
+SQLite database converted to MySQL
+MySQL Database set up and deployed with the application in Microsoft Azure and Docker
+Selenium Webdriver added for autonamous front end testing
+
 
 ### Sprint 3
+Within our final sprint, Muhammad conintinued to work through bug fixes found during deployment and was able to integrate admin user functionality which allows an admin to edit and delete a point of interest where a normal user would not be able to. This final major functionality addition was implemented into the Microsoft Azure enviroment and works correctly when deployed.
+
+
+
+#### Sprint 3 Additions:
+Admin users and admin user functionality added to the application
+Apache Licensing added to the application
+Documentation added alongside the application
+Mobile application functional and responsive
 
 
 
