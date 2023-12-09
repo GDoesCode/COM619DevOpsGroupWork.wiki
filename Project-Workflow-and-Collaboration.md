@@ -43,16 +43,21 @@ Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managin
 Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress and potential blockers on tickets in the task boards. We often had sidebars to present new functionality to the rest of the team. The tasks discussed and worked on within each sprint was as follow:
 
 ### Sprint 1
-The first task for the team was to get a basic application working locally, then handing it over to our deployment member to tweak it and get it up and running within Azure. Luckily, developer Muhammad already had a basic working application he'd created as part of another project. This included: Logged in user functionality, where a user can log in to edit or add a new point of interest; Users can search for and edit points of interest using the map feature embedded on the site. After being handed to Josh, he was in constant communication with Muhammad and Danny to discuss errors and possible bug's that occured.
+The first task for the team was to get a basic application working locally, then handing it over to our deployment member to tweak it and get it up and running within Azure. Luckily, developer Muhammad already had a basic working application he'd created as part of another project. 
+
+This included: 
+* Logged in user functionality, where a user can log in to edit or add a new point of interest.
+* Users can search for and edit points of interests using the map feature embedded on the site. 
+
+After being handed to Josh, he was in constant communication with Muhammad and Danny to discuss errors and possible bug's that occurred.
 A working application was run up on Azure, which then allowed Josh to begin working on the next steps: Launching the application through Docker and adding OpenSSL to use a self signed certificate, enabling the application to run using HTTPS.
-Deployment through Docker and creating a HTTPS environment were completed during this sprint with only a couple of minor bugs that Muhammad was able to find and resolve quickly.
+Deployment was done through Docker and creating a HTTPS environment was completed during this sprint with only a couple of minor bugs that Muhammad was able to find and resolve quickly.
 
 #### Sprint 1 Additions:
  - Basic working map application produced
  - Logged in user functionality within the application
  - Application deployed on Docker within Microsoft Azure
  - Application deployed using OpenSSL, allowing it to use HTTPS
-
 
 ### Sprint 2
 Muhammad continued to work on the application during this sprint. He had converted the original SQLite database to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. 
