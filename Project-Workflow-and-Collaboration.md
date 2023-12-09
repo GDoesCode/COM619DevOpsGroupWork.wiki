@@ -44,12 +44,12 @@ Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managin
 
 Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress on tickets in the task boards. The work discussed and worked on within each sprint was as follow:
 
-# Sprint 1
+### Sprint 1
 test
 
-# Sprint 2
+### Sprint 2
 
-# Sprint 3
+### Sprint 3
 
 
 
