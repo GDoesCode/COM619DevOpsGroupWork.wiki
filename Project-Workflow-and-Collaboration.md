@@ -38,7 +38,18 @@ For communication whilst collaborating we utilised Microsoft Teams to communicat
 
 Finally we had scrum sessions that were held every Thursday, where we would report on our progress on the project, discuss any issues or blockers that are affecting our progress on the project or affecting any tasks that are on the Kanban boards and if necessary request for help with one and other within the team. Alongside the weekly scrum sessions every 3 weeks we held a sprint review meeting to see
 
+## Following the Agile Methodology
 
+Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managing the sprints was the teams Scrum Master, Josh Clarke along with Project Manager / Product Owner, Danny Agha. 
+
+Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress on tickets in the task boards. The work discussed and worked on within each sprint was as follow:
+
+# Sprint 1
+test
+
+# Sprint 2
+
+# Sprint 3
 
 
 
