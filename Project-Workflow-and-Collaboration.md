@@ -70,7 +70,7 @@ While Muhammad and Josh were working on the application and deployment, Danny st
  - Session based login system added to the application
  - Original application's database which was SQLite converted to MySQL
  - MySQL Database set up and deployed with the application in Microsoft Azure and Docker
- - Built Unit and Integration Tests using Selenium to test front end features and functionality of the mapping application.
+ - Created Unit and Integration Tests using Selenium to test front end features and functionality of the mapping application.
 
 ### Sprint 3
 Within our final sprint, Muhammad conintinued to work through bug fixes found during deployment and was able to integrate admin user functionality which allows an admin to edit and delete a point of interest where a normal user would not be able to. This final major functionality addition was implemented into the Microsoft Azure enviroment and works correctly when deployed.
