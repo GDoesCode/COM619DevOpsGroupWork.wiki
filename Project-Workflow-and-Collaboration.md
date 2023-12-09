@@ -73,14 +73,17 @@ While Muhammad and Josh were working on the application and deployment, Danny st
  - Created Unit and Integration Tests using Selenium to test front end features and functionality of the mapping application.
 
 ### Sprint 3
-Within our final sprint, Muhammad conintinued to work through bug fixes found during deployment and was able to integrate admin user functionality which allows an admin to edit and delete a point of interest where a normal user would not be able to. This final major functionality addition was implemented into the Microsoft Azure enviroment and works correctly when deployed.
+Within our final sprint, Muhammad continued to work through bug fixes found during deployment and was able to integrate admin user functionality which allows an admin to edit and delete a point of interest where a normal user would not be able to. This final major functionality addition was implemented into the Microsoft Azure environment and works correctly when deployed.
 
+Muhammad and Danny would collaborate together in making the application responsive and well presented for mobiles and desktop use. They also tested the responsiveness and presentation on mobiles through UAT testing on their personal mobile devices and also inspecting through google chrome's mobile view.
 
+Danny started working on the documentation for the application, Danny applied Apache licence to all source code of the application and applied it to the project repository itself, wrote up a GDPR policy informing our users how the application uses personal data and how the application is compliant with UK GDPR practises and policies, finally Danny started writing up documentation for the project's repository GitHub Wiki.  
 
 #### Sprint 3 Additions:
  - Admin users and admin user functionality added to the application
  - Apache Licensing added to the application
- - Documentation added alongside the application
+ - GDPR Policy written and added to the application
+ - GitHub Wiki documentation added alongside the application
  - Mobile application functional and responsive
 
 
