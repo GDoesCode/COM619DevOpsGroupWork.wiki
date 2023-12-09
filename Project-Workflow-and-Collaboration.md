@@ -42,7 +42,7 @@ Finally we had scrum sessions that were held every Thursday, where we would repo
 
 Within NodeNinjas we worked in 3 sprints to produce a final deliverable. Managing the sprints was the teams Project Manager / Product Owner, Danny Agha. along with Scrum Master, Josh Clarke.
 
-Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress on tickets in the task boards. The tasks discussed and worked on within each sprint was as follow:
+Every Monday and Thursday we conducted our scrum meetings either over Microsoft Teams or face to face at the University to discuss progress and potential blockers on tickets in the task boards. We often had sidebars to present new functionality to the rest of the team. The tasks discussed and worked on within each sprint was as follow:
 
 ### Sprint 1
 The first task for the team was to get a basic application working locally, then handing it over to our deployment member to tweak it and get it up and running within Azure. Luckily, developer Muhammad already had a basic working application he'd created as part of another project. This included: Logged in user functionality, where a user can log in to edit or add a new point of interest; Users can search for and edit points of interest using the map feature embedded on the site. After being handed to Josh, he was in constant communication with Muhammad and Danny to discuss errors and possible bug's that occured.
