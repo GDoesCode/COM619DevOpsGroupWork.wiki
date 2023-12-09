@@ -60,18 +60,17 @@ Deployment was done through Docker and creating a HTTPS environment was complete
  - Application deployed using OpenSSL, allowing it to use HTTPS
 
 ### Sprint 2
-Muhammad continued to work on the application during this sprint. He had converted the original SQLite database to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. 
+Muhammad continued to work on the application during this sprint. He had converted the original application's database which was SQLite to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. 
 This extra functionality was then passed to Josh who set up MySQL within the Microsoft Azure environment and was able to work closely with Muhammad and Danny to ensure the latest deployment version would work correctly. 
 Any issues that occurred as a result of this new functionality were swiftly handled by Muhammad and Danny who worked together to fix the issues before pushing them up to Josh.
 
-While Muhammad and Josh were working on the application and deployment, Danny was working on getting the Selenium Webdriver up and running to test the front end functionailty of the application autonomously.
+While Muhammad and Josh were working on the application and deployment, Danny started working on Testing by building integration and unit Tests with Selenium to test the features and functionality of the application automatically.
 
 #### Sprint 2 Additions:
  - Session based login system added to the application
- - SQLite database converted to MySQL
+ - Original application's database which was SQLite converted to MySQL
  - MySQL Database set up and deployed with the application in Microsoft Azure and Docker
- - Selenium Webdriver added for autonamous front end testing
-
+ - Built Unit and Integration Tests using Selenium to test front end features and functionality of the mapping application.
 
 ### Sprint 3
 Within our final sprint, Muhammad conintinued to work through bug fixes found during deployment and was able to integrate admin user functionality which allows an admin to edit and delete a point of interest where a normal user would not be able to. This final major functionality addition was implemented into the Microsoft Azure enviroment and works correctly when deployed.
