@@ -50,22 +50,24 @@ A working application was run up on Azure, which then allowed Josh to begin work
 Deployment through Docker and creating a HTTPS environment were completed during this sprint with only a couple of minor bugs that Muhammad was able to find and resolve quickly.
 
 #### Sprint 1 Additions:
-Basic working map application produced
-Logged in user functionality within the application
-Application deployed on Docker within Microsoft Azure
-Application deployed using OpenSSL, allowing it to use HTTPS
+ - Basic working map application produced
+ - Logged in user functionality within the application
+ - Application deployed on Docker within Microsoft Azure
+ - Application deployed using OpenSSL, allowing it to use HTTPS
 
 
 ### Sprint 2
-Muhammad continued to work on the application during this sprint. He had converted the original SQLite database to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. This extra functionality was then passed to Josh who set up MySQL within the Microsoft Azure environment and was able to work closely with Muhammad and Danny to ensure the latest deployment version would work correctly. Any issues that occurred as a result of this new functionality were swiftly handled by Muhammad and Danny who worked together to fix the issues before pushing them up to Josh.
+Muhammad continued to work on the application during this sprint. He had converted the original SQLite database to MySQL along with fixing any bugs that may have occurred as a result of the move to cloud based deployment between minor incremental changes. Also added during this time was the use of sessions so a logged in user would remain logged in if they left the site then came back. 
+This extra functionality was then passed to Josh who set up MySQL within the Microsoft Azure environment and was able to work closely with Muhammad and Danny to ensure the latest deployment version would work correctly. 
+Any issues that occurred as a result of this new functionality were swiftly handled by Muhammad and Danny who worked together to fix the issues before pushing them up to Josh.
 
 While Muhammad and Josh were working on the application and deployment, Danny was working on getting the Selenium Webdriver up and running to test the front end functionailty of the application autonomously.
 
 #### Sprint 2 Additions:
-Session based login system added to the application
-SQLite database converted to MySQL
-MySQL Database set up and deployed with the application in Microsoft Azure and Docker
-Selenium Webdriver added for autonamous front end testing
+ - Session based login system added to the application
+ - SQLite database converted to MySQL
+ - MySQL Database set up and deployed with the application in Microsoft Azure and Docker
+ - Selenium Webdriver added for autonamous front end testing
 
 
 ### Sprint 3
@@ -74,10 +76,10 @@ Within our final sprint, Muhammad conintinued to work through bug fixes found du
 
 
 #### Sprint 3 Additions:
-Admin users and admin user functionality added to the application
-Apache Licensing added to the application
-Documentation added alongside the application
-Mobile application functional and responsive
+ - Admin users and admin user functionality added to the application
+ - Apache Licensing added to the application
+ - Documentation added alongside the application
+ - Mobile application functional and responsive
 
 
 
