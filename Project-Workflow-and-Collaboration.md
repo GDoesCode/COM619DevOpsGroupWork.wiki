@@ -34,7 +34,9 @@ This image shows the rules that we set in place where where pull requests going 
 
 It was the team's responsibility to look at fixing any merge conflicts that arose whilst attempting to pull request from any branch.
 
-For communication whilst collaboration we utilised Microsoft Teams to communicate day to day either by text or voice chat.
+For communication whilst collaborating we utilised Microsoft Teams to communicate day to day either by text or voice chat. 
+
+Finally we had scrum sessions that were held every Thursday, where we would report on our progress on the project, discuss any issues or blockers that are affecting our progress on the project or affecting any tasks that are on the Kanban boards and if necessary request for help with one and other within the team. Alongside the weekly scrum sessions every 3 weeks we held a sprint review meeting to see
 
 
 
