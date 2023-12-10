@@ -14,7 +14,7 @@ At NodeNinjas we are looking at developing a standalone mobile application which
 
 ## Mobile Testing (JUnit, AndroidJUnit, Espresso)
 
-Since one of our upcoming features that we are looking to release is a standalone mobile application, we at NodeNinjas want to look at effectively testing all the features and functionality of the upcoming mobile application. To test the features and functionality of our upcoming mobile application we are looking to incorporate JUnit for unit testing, AndroidJUnit for our integration tests and Espresso for UI testing.
+Since one of our upcoming features that we are looking to release is a standalone mobile application, we at NodeNinjas want to look at effectively testing all the features and functionality of the upcoming mobile application. To test these features and functionality of our upcoming mobile application we are looking to incorporate JUnit for unit testing, AndroidJUnit for our integration tests and Espresso for UI testing.
 
 ## Swagger Documentation
 
