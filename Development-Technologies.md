@@ -24,7 +24,14 @@ As a group we decided that using JavaScript with NodeJS would be a better option
 
 One of the main advantages of JavaScript is the simplicity and ease when developing large complex web applications. JavaScript is historically inherently fast as it can be used to build high-performance applications that can handle complex calculations and operations. As well as this, its ability to execute code on the client side also makes it faster than server-side languages such as JSP, reducing the time required for data transfer. 
 
-One disadvantage of JSP that swayed us from using it is the difficulty for developers to perform database connectivity. After doing some research we found out that there were a range of issues faced when trying to use a database ranging from connection to missing data issues
+One disadvantage of JSP that swayed us from using it is the difficulty for developers to perform database connectivity. After doing some research we found out that there were a range of issues faced when trying to use a database ranging from connection to missing data issues which lead us away from using JSP as we had databases at the heart of our project.
+
+# MySQL
+
+## What is MySQL
+MySQL is the most popular open source database that is used world wide by many of the most used world applications such as Facebook, Twitter, Netflix and Uber. MySQL uses relational databases which makes use of separate tables within a database to store different data making the database more organized and structured. These factors offer a flexible programming environment when integrating with other technologies.
+
+
 
 
 
