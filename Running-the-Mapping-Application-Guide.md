@@ -2,7 +2,10 @@
 
 ### Prerequisite software required to run this application locally 
 * [Download NodeJS](https://nodejs.org/en/download/)
+* [Download XAMPP](https://www.apachefriends.org/download.html)
 * Choice of IDE is up to personal preference but here at NodeNinjas we utilised [Visual Studio Code](https://code.visualstudio.com/download) for development
+
+
 
 ## How to run the application on Azure
 * All below packages must first be installed and correctly set up. The commands are to be run on the azure command line.
