@@ -12,12 +12,16 @@ We at NodeNinjas are looking at improving our development, testing and deploymen
 
 At NodeNinjas we are looking at developing a standalone mobile application which will allow our users to seamlessly create and upload POIs(Points Of interests) using their GPS location from there personal mobile devices. Alongside that functionality we are hoping with a standalone mobile application that we can provide our users with a better and improved responsive front end and improved user experience.
 
+## Mobile Testing (JUnit, AndroidJUnit, Espresso)
+
+Since one of our upcoming features that we are looking to release is a standalone mobile application, we at NodeNinjas want to look at effectively testing all the features and functionality of the upcoming mobile application. To test the features and functionality of our upcoming mobile application we are looking to incorporate JUnit for unit testing, AndroidJUnit for our integration tests and Espresso for UI testing.
+
 ## Swagger Documentation
 
 We are looking to utilise Swagger to enhance our development experience for our creators and consumers for the Mapping Application by providing clear documentation off our application's API's and endpoints.
 
 ## Interested in Contributing?
 
-If you are interested in contributing and assisting us with any of these upcoming features for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
+If you are interested in contributing and assisting us with any of these upcoming features or technologies for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
 
 
