@@ -19,7 +19,7 @@ Within this wiki page there are various documents that will provide information 
 
 ## Feature List & Feature Information
 * [Upcoming Features (Features Coming Soon)](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Upcoming-Features-(Features-Coming-Soon))
-* [Points Of Interests](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Points-Of-Interest)
+* [Points Of Interests User Guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Points-Of-Interest)
 
 ## Team Roles
 
