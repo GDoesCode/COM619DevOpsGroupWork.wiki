@@ -31,6 +31,11 @@ One disadvantage of JSP that swayed us from using it is the difficulty for devel
 ## What is MySQL
 MySQL is the most popular open source database that is used world wide by many of the most used world applications such as Facebook, Twitter, Netflix and Uber. MySQL uses relational databases which makes use of separate tables within a database to store different data making the database more organized and structured. These factors offer a flexible programming environment when integrating with other technologies.
 
+## How we have used Databases
+We have used database in out project to store a range of data from points of interest data to user data. We have two databases: one to store the points  of interest, users data and review data (future development) and one to store the session data. The first table that stored the points of interest data  has 10 columns that store the point of interests': the ID, Name, Type, Country, Region, Longitude, Latitude, Description, Recommendations and image reference. The reviews table has three columns: review ID, POI ID and the review. The users table has four columns: the ID, username, password and admin status. The sessions database includes a sessions table which includes three columns: the session ID, expiry date and session data. 
+
+These databases form a crucial component of the backend for our application as without them we would not be able to perform many of the key functionality and requirements.
+
 
 
 
