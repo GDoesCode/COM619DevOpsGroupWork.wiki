@@ -65,6 +65,11 @@ You will be prompted with a message stating that the server and the MySQL databa
 
 ![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/7141946e-b4e7-429c-93a4-c49d3c5a4808)
 
+After the server and database have been successfully setup and running on your Azure Virtual Machine you can then view the application by going to your Azure DNS Name on port :8080. "Your Azure DNS Name:8080"
+
+![Home Page showcasing running application](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/c169f7bd-bde8-40d4-922d-2ac6a598180b)
+**SUCCESS** You have successfully launched the application and can now use the Mapping Application made by us 
+
 ## How to run the application in Docker
 * Follow the steps to run the application within Azure
 
