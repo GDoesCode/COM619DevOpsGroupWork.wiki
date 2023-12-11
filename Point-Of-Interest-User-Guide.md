@@ -82,3 +82,5 @@ Once you have filled in all the fields with the new details to edit the POI like
 
 If successful in editing a POI you will be notified with a success message that the POI was edited successfully.
 
+## Deleting a Point of Interest
+
