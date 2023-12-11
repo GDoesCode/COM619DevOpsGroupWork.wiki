@@ -30,3 +30,16 @@ If successful in creating a POI you will be notified with a success message that
 You can even search for that new POI by region, as you can see in the image above it is the POI I have just created.
 ![My created POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/351ac91a-4437-4729-a7af-4581b0aea2f2)
 It's also in the list of Found POIs by searching the region off the created POI.
+
+## Editing a Point of Interest
+
+Editing a Point Of Interest is very straight forward and simple, once you have found the POI you want to edit by searching by region simply press the edit button on the found POI to edit it.
+![Edit](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/e84253f5-8a4e-496a-8b20-d9d0129e077e)
+When you press the Edit button on a POI that you would like to edit the details of the POI, you will be prompted to the right of the screen to fill in the details to edit the POI.
+![Editing a POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/ddedab16-ea9d-4c23-9486-a5bd7b83c867)
+Once you have filled in all the fields with the new details to edit the POI like shown in the image above press GO! to edit the POI details.
+
+![POI Edited Success Message](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/92742a6a-65ab-48be-a570-74c412fe75a8)
+
+If successful in editing a POI you will be notified with a success message that the POI was edited successfully.
+
