@@ -68,7 +68,7 @@ Once you have selected the image you want to upload for that specific Point Of I
 If the image was successfully uploaded for that Point Of Interest a success message will be displayed to you.
  
 # Admin User Guide
-Admins have the functionality of doing all the features and functionality that a standard user can do but they have the ability to Edit and Delete a Point Of Interest
+Admins have the functionality of doing all the features and functionality that a standard user can do but they have the ability to Edit and Delete a Point Of Interest off the Mapping Application
 
 ## Editing a Point of Interest
 
