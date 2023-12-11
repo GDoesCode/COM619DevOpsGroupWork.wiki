@@ -1,6 +1,6 @@
 # What is a Point Of Interest
 
-# User guide
+# Standard User guide
 
 ## Getting Started
 
@@ -30,6 +30,8 @@ If successful in creating a POI you will be notified with a success message that
 You can even search for that new POI by region, as you can see in the image above it is the POI I have just created.
 ![My created POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/351ac91a-4437-4729-a7af-4581b0aea2f2)
 It's also in the list of Found POIs by searching the region off the created POI.
+
+# Admin User Guide
 
 ## Editing a Point of Interest
 
