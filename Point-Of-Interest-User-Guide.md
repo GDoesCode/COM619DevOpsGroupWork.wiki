@@ -18,7 +18,17 @@ Application Link: https://opennms1uksouthcloudazureapp.brazilsouth.cloudapp.azur
 
 To view the Mapping Application click on the application link above to navigate to the Mapping Application. You will then be presented with a message regarding our GDPR Policy and a link to where you can view further documentation regarding the Open Source Mapping Application.
 
-You can also log on to our Mapping Application or sign up to our Mapping Application. Having an account allows you to enjoy the features and functionality that I have stated in the bullet points above on this page. Administrators off the Mapping Application have the ability edit or delete POIs off our mapping application's database.
+## Login/Sign-Up
+
+You can also log on to our Mapping Application or sign up to our Mapping Application. Having an account allows you to enjoy the features and functionality that I have stated in the bullet points above on this page. 
+
+![Login](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/c21e2e3a-0448-4971-83a8-5e36ecba4700)
+Here you can Login onto the Mapping Application to enjoy the wonderful features and functionality of our Mapping Application.
+
+![Sign Up ](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/230a8e81-b255-4a77-ba1c-9900ad95b5fb)
+Here on our Mapping Application is where you can create your own account to access the wonderful features and functionality of our Mapping Application
+
+## Search a Point Of Interest by Region
 
 ![Viewing without logged in](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/61a3e302-12f1-4295-b0b6-a668a230a9cf)
 Don't worry you don't need an account to get involved with the Mapping Application. If you would like to view some POIs that our fellow users have added you can simply search by region and you will be presented with some created POIs. If you would like to create some new POIs either log in to the Mapping Application or create an account to get started.
@@ -58,6 +68,7 @@ Once you have selected the image you want to upload for that specific Point Of I
 If the image was successfully uploaded for that Point Of Interest a success message will be displayed to you.
  
 # Admin User Guide
+Admins have the functionality of doing all the features and functionality that a standard user can do but they have the ability to Edit and Delete a Point Of Interest
 
 ## Editing a Point of Interest
 
