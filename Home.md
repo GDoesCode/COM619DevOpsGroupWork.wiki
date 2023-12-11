@@ -11,15 +11,15 @@ Within this wiki page there are various documents that will provide information 
 
 ## Contents
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
-* [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
-* [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
-* [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 * [Development Technologies](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Development-Technologies)
+* [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
+* [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
+* [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
 * [Testing](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Testing)
 
 ## Feature List & Feature Information
-* [Upcoming Features (Features Coming Soon)](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Upcoming-Features-(Features-Coming-Soon))
 * [Points Of Interests User Guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Points-Of-Interest)
+* [Upcoming Features (Features Coming Soon)](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Upcoming-Features-(Features-Coming-Soon))
 
 ## Team Roles
 
