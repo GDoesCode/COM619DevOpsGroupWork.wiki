@@ -31,6 +31,25 @@ You can even search for that new POI by region, as you can see in the image abov
 ![My created POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/351ac91a-4437-4729-a7af-4581b0aea2f2)
 It's also in the list of Found POIs by searching the region off the created POI.
 
+## Point Of Interest Photo Upload
+All users have the functionality of uploading an image and associating that image to a specific Point of Interest. To do so search for the Point Of Interest that you are interested in uploading an image for, once you have found the specific POI you are looking for press the upload button.
+
+![Choose File](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/444c5831-7268-43f0-a96c-40733db09c36)
+
+Depending on your systems operating system (Windows or Mac OSX) you will be presented with your system's file manager from there you can select an image for upload for your chosen POI.
+
+![File Explorer Image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/a982433d-45a7-4ee7-bc0b-76e113763f41)
+
+Find and locate your chosen image that you want to upload for your chosen Point Of Interest.
+
+![Uploaded Image for POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/25721fd6-2a47-4309-a44b-39d573d9dce9)
+
+Once you have selected the image you want to upload for that specific Point Of Interest press the upload button to upload that specific image for that specific Point Of Interest.
+
+![Successful Image Upload](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/bad2e374-9f09-4acf-a194-b13fc852dfde)
+
+If the image was successfully uploaded for that Point Of Interest a success message will be displayed to you.
+ 
 # Admin User Guide
 
 ## Editing a Point of Interest
