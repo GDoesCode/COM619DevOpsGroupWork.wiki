@@ -1,6 +1,13 @@
 # What is a Point Of Interest
 
 # Standard User guide
+This User Guide information  is for a non admins, non admins have the ability to
+* Login/Sign-Up
+* Search a Point Of Interest By Region (For Searching by region you don't need an account but standard users can still do that)
+* Add a new POI
+* Upload a photo for a Point Of interest
+* Recommend a Point Of Interest (Not Released Upcoming Feature)
+* Review a Point Of Interest (Not Released Upcoming Feature) 
 
 ## Getting Started
 
