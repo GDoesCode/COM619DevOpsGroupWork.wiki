@@ -33,6 +33,7 @@ Within this wiki page there are various documents that will provide information 
 
 ## Technologies Used for this project.
 * To host the application and store the database that supported our application, we utilised Microsoft Azure cloud solutions to host and store our application and database.
+* The application is securely hosted on https using a self signed certificate created using OpenSSL.
 * Our database technology was MySQL.
 * Languages that were used were Node, JavaScript, HTML, CSS and MySQL.
 * Collaboration technologies that were utilised was Microsoft Teams for voice and text communication with the team, the team also utilised GitHub for code collaboration work, visualising project and workflows and finally for wiki documentation of our application.
