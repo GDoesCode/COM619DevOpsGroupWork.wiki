@@ -72,15 +72,21 @@ Admins have the functionality of doing all the features and functionality that a
 
 ## Editing a Point of Interest
 
-Editing a Point Of Interest is very straight forward and simple, once you have found the POI you want to edit by searching by region simply press the edit button on the found POI to edit it.
+Editing a Point Of Interest is very straight forward and simple, once you have found the Point ff Interest you want to edit by searching by region simply press the edit button on the found Point Of Interest to edit it.
 ![Edit](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/e84253f5-8a4e-496a-8b20-d9d0129e077e)
-When you press the Edit button on a POI that you would like to edit the details of the POI, you will be prompted to the right of the screen to fill in the details to edit the POI.
+When you press the Edit button on a Point Of Interest that you would like to edit the details of the Point Of Interest, you will be prompted to the right of the screen to fill in the details to edit the POI.
 ![Editing a POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/ddedab16-ea9d-4c23-9486-a5bd7b83c867)
-Once you have filled in all the fields with the new details to edit the POI like shown in the image above press GO! to edit the POI details.
+Once you have filled in all the fields with the new details to edit the Point Of Interest like shown in the image above press GO! to edit the Point Of Interest details.
 
 ![POI Edited Success Message](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/92742a6a-65ab-48be-a570-74c412fe75a8)
 
-If successful in editing a POI you will be notified with a success message that the POI was edited successfully.
+If successful in editing a Point Of Interest you will be notified with a success message that the POI was edited successfully.
 
 ## Deleting a Point of Interest
+
+Deleting a Point of Interest is also very straight forward and simple like editing a Point Of Interest, once you have found the Point Of Interest you would like to delete, simply press the Delete button on the found Point Of Interest to delete that specific Point Of Interest.
+![Deleting a POI](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/23aa0464-6b53-4a47-a37a-a3a58719a92e)
+
+![Success Delete Image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/6abb5cce-59d9-49bc-88c9-f9114e933456)
+If the deletion off that specific Point Of Interest was successful you will be prompted with a success message stating that the POI was successfully deleted.
 
