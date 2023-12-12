@@ -99,3 +99,5 @@ Haven't got a Desktop or a Laptop PC no sweat, all the features and functionalit
 ![Mobile View](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/5647baac-a66e-4952-8686-59f844bc4332)
 
 Here is the application working and running on one of our collaborators personal mobile device. All the functionality and features mentioned in this guide work on Mobile/Tablet Smart Devices.
+
+# Developer Guide
