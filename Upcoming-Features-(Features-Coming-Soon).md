@@ -30,6 +30,7 @@ We are looking at adding two new features that are will give more information an
 
 ## Interested in Contributing?
 
-If you are interested in contributing and assisting us with any of these upcoming features or technologies for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
+If you are interested in contributing with any of these upcoming features or technologies for our Open-Source Mapping Application, have a look at our [Project Contribution Guidelines](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Contribution-Guidelines), there it will give you information on how you can contribute to our project.
 
+If you have any questions or queries regarding contributing do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss regarding your queries or questions.
 
