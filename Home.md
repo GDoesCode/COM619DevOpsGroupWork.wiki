@@ -25,9 +25,9 @@ Within this wiki page there are various documents that will provide information 
 
 | Name & Github Profile  | Email Contact  | Role Within Project|
 | ------------- | ------------- | ------------- |
-| Danial "**Danny**" Agha **(https://github.com/DAghaSolent)** |**5aghad30@solent.ac.uk**|Project Manager, Software Testing and Documentation|
-|Muhammad "**Ahub**" Sajid **(https://github.com/AhubSajid)**|**5sajim26@solent.ac.uk**|Lead Developer, Documentation|
-|Gaetano Archer **(https://github.com/GDoesCode)**|**5archg31@solent.ac.uk**||
+| Danial "**Danny**" Agha **(https://github.com/DAghaSolent)** |**5aghad30@solent.ac.uk**|Project Manager, Development Support, Software Testing and Documentation|
+|Muhammad "**Ahub**" Sajid **(https://github.com/AhubSajid)**|**5sajim26@solent.ac.uk**|Lead Developer and  Documentation|
+|Gaetano Archer **(https://github.com/GDoesCode)**|**5archg31@solent.ac.uk**|Software Tester|
 |Josh Clarke **(https://github.com/JoshC98)**|**5clarj31@solent.ac.uk**| Scrum Master, Cloud Solution and Deployment for Mapping Application|
 |Jacob Shattock **(https://github.com/jacob-shattock-solent)**|**5shatj38@solent.ac.uk**|Monitoring of Mapping Application|
 
