@@ -20,6 +20,14 @@ Since one of our upcoming features that we are looking to release is a standalon
 
 We are looking to utilise Swagger to enhance our development experience for our creators and consumers for the Mapping Application by providing clear documentation off our application's API's and endpoints.
 
+## Point Of Interest User Features
+
+We are looking at adding two new features that are will give more information and functionality to each Point Of Interest for our users.
+* Adding the ability for our all users to write a review for each Point Of Interest.
+* All Point Of Interests will hold a recommendation value and users can click on the recommendation button to increase the recommendation value of a specific Point Of Interest, this will boost interest and recommend a specific Point Of Interest
+
+ counter where users can click the counter to recommend a Point Of Interest and  
+
 ## Interested in Contributing?
 
 If you are interested in contributing and assisting us with any of these upcoming features or technologies for our Open-Source Mapping Application do get in touch with our project manager Danny Agha at **5aghad30@solent.ac.uk** to discuss how you can contribute with these upcoming features or contribute in other areas or features of our Open-Source Mapping Application.
