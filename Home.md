@@ -13,6 +13,7 @@ Within this wiki page there are various documents that will provide information 
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
 * [Development Technologies](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Development-Technologies)
 * [GDPR Guidelines Acceptance Policy](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/GDPR-Guidelines-Acceptance-Policy)
+* [Project Contribution Guidelines](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Contribution-Guidelines)
 * [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 * [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
 * [Testing](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Testing)
