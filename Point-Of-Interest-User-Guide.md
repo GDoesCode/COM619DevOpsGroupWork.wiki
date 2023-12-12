@@ -94,4 +94,8 @@ If the deletion off that specific Point Of Interest was successful you will be p
 
 # Mobile View
 
-Haven't got a desktop no sweat, all the features and functionality work responsively on a mobile application whether that be your Android or iOS Smartphone or Tablet.
+Haven't got a Desktop or a Laptop PC no sweat, all the features and functionality can be enjoyed and work responsively on a mobile application whether that be your Android or iOS Smartphone or Tablet.
+
+![Mobile View](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/5647baac-a66e-4952-8686-59f844bc4332)
+
+Here is the application working and running on one of our collaborators personal mobile device.
