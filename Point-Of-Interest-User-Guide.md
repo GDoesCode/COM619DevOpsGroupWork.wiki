@@ -91,3 +91,7 @@ Once you have found the Point Of Interest you would like to delete, simply press
 ![Success Delete Image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/6abb5cce-59d9-49bc-88c9-f9114e933456)
 
 If the deletion off that specific Point Of Interest was successful you will be prompted with a success message stating that "you have deleted a POI".
+
+# Mobile View
+
+Haven't got a desktop no sweat, all the features and functionality work responsively on a mobile application whether that be your Android or iOS Smartphone or Tablet.
