@@ -17,6 +17,7 @@ Within this wiki page there are various documents that will provide information 
 * [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 * [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
 * [Testing](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Testing)
+* [Monitoring](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Monitoring)
 
 ## Feature List & Feature Information
 * [Points Of Interests User Guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Points-Of-Interest)
