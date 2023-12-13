@@ -23,4 +23,10 @@ Some things you should bare in mind before attempting to work on this project.
 6. Once the specific files you are intending to push up to your forked remote repository have been staged you should commit the files with a commit message using your preferred Version Control System. Please explain clearly within your commit message what changes you are making within that commit.
 
 7. Once you have committed your changes and ready to push your changes to your forked remote repository. Push them changes to your forked remote repository with your preferred Version Control System. 
+
+8. Create a Pull Request. To do this go to the GitHub page of your forked repository. Click on the "New Pull Request" button, ensure you are comparing the correct branches and provide good information about what is included in this pull request and how it can improve the current codebase.
+
+9. Our collaborators will review your Pull Request. Make the necessary changes based on the feedback provided by one of the main collaborators to the project.
+
+10. Once approved by one of our main collaborators on this project, you can merge the changes into the main project and have contributed to the project.
      
