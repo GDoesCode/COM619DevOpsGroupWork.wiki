@@ -11,4 +11,4 @@ Some things you should bare in mind before attempting to work on this project.
 ### Contribution Workflow Guidelines
 
 1. Navigate to our [Project GitHub repository](https://github.com/GDoesCode/COM619DevOpsGroupWork). In the top right corner of our project GitHub Repository press the fork button to create your own fork. This will create a copy of our project repository under your GitHub account.
-2.     
+2. Clone your forked repository to your local machine to     
