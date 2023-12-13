@@ -1,4 +1,5 @@
 # What is a Point Of Interest
+A point of interest is a location uploaded to our database by users. This location can represent a town, city or monument that may be of interest to others. 
 
 # Standard User guide
 This User Guide information  is for a non admins, non admins have the ability to
