@@ -103,6 +103,6 @@ Here is the application working and running on one of our collaborators personal
 
 # Developer Guide
 ## File Structure
-
+![FileStructure](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/c8359c21-6117-4a94-9c10-4d8303568166)
 ## The main component of the application
-From a development point of view, the application is built upon the 
+From a development point of view, the application is built upon the app.mjs. This is the brain of the application and deals with a lot of the logic, resources and routing behind the application.  
