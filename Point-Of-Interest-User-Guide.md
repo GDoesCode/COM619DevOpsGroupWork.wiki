@@ -116,4 +116,5 @@ As well as handling the database connections the app.mjs file also dealt with au
 On the topic of users, the app.mjs also handles the signing up of new users by reading in the values entered into the form, checking that the password has correctly been entered using a confirm password field and then checking whether the username is available for the user. This is done by searching for the user in the point of interests user table and if a user is found with that name this is fed back to the user asking them to choose another username. If all the values entered are correct the user is added to the database and is informed about the successful registration. 
 ![SignUp](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/5f3c5581-a09a-46ca-b46c-98c5778c556b)
 
+Building on the idea of users, the app.mjs also handles the login functionality 
 
