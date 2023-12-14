@@ -301,7 +301,29 @@ reviewPOI(req,res){
 
 ## POI & Review Data-Access-Object (DAO)
 The DAOs is directly connected to the database as it is used to performed the required SQL queries. Using functions the data is read in from the controller and is added to the queries. These queries are then carried out and the response is recorded. Depending on the result it is sent back to the controller.
-![DAO](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/0312fc0d-74cc-4b73-936b-0c5f476cc85e)
+
+```
+deletePOIById(poiId) {
+    return new Promise((resolve, reject) => {
+        this.db.getConnection((err, connection) => {
+            if (err) {
+                reject(err);
+            }
+            const query1 = 'DELETE FROM pointsofinterest WHERE id = ?';
+            connection.query(query1, [poiId], (queryErr, result) => {
+                connection.release(); // Instead of connection.end()
+
+                if (queryErr) {
+                    console.error('Error executing DELETE query:', queryErr);
+                    reject(queryErr);
+                } else {
+                    resolve(result); // Only pass the result to resolve
+                }
+            });
+        });
+    });
+}
+```
 
 ## Public Folder
 The public folder holds all the user side code including HTML and JavaScript pages as well as folders for uploading images.
