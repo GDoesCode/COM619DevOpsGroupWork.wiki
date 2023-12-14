@@ -108,7 +108,35 @@ Here is the application working and running on one of our collaborators personal
 From a development point of view, the application is built upon the app.mjs. This is the brain of the application and deals with a lot of the logic, resources and routing behind the application. 
 
 Within the app.mjs file we initialize both the points of interest and session databases, specifying any values that are required including the database name, host and password. This will allow our application to connect to the database and perform queries.
-![DatabaseInit](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/944b2604-adb5-4526-95a2-12fb7e9d6ec2)
+
+```
+const MySQLStore = mysqlSession(session);
+const sessionStore = new MySQLStore({
+    host: 'localhost',
+    user: 'root',
+    password: '',
+    database: 'sessions', // Create a separate database for sessions
+    clearExpired: true,
+    checkExpirationInterval: 900000, // How frequently expired sessions will be cleared (in milliseconds)
+    expiration: 86400000, // Session expiration in milliseconds (1 day)
+  });
+  app.use(
+    session({
+      secret: 'random',
+      resave: false,
+      saveUninitialized: true,
+      store: sessionStore,
+    })
+  );
+const con = mysql.createConnection({
+    host: "localhost",
+    user: "root",
+    password: "C0m619D3V0ps!",
+    database: "pointsofinterest",
+    port: 3306,
+    ssl: {ca: fs.readFileSync("ca.pem")}
+});
+```
 
 As well as handling the database connections the app.mjs file also dealt with authenticating user access to certain functionalities. For example certain activities such as adding a point of interest was meant to only allow logged in users to do this so we created middleware within the app.mjs file to check the login status of the user. This middleware was then further developed to limit user access to certain functions such as deleting a point of interest which was only meant to be performed by admin users. To do this we added a new column to the table for the users to determine their admin status and then checked this within the middleware.
 ![Middleware](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/bc6b5ac9-e90a-4752-b954-aef4c2bfec34)
