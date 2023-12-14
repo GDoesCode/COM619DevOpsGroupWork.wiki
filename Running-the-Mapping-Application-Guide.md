@@ -4,6 +4,11 @@
 * [Download NodeJS](https://nodejs.org/en/download/)
 * [Download XAMPP](https://www.apachefriends.org/download.html)
 * Choice of IDE is up to personal preference but here at NodeNinjas we utilised [Visual Studio Code](https://code.visualstudio.com/download) for development
+### Running the application
+1. Open Visual Studio Code and clone our repository into a folder
+2. Open the XAMPP control panel and click start on both MySQL and Apache
+3. Click the Admin button next to MySQL on the control panel and this will take you to PHPMYADMIN
+
 
 
 
