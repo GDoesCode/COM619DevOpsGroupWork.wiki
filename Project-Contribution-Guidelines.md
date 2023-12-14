@@ -30,7 +30,7 @@ Some things you should bare in mind before attempting to work on this project.
 
 10. Once approved by one of our main collaborators on this project, you can merge the changes into the main project and have contributed to the project.
 
-### Dev Ops Practises
+### DevOps Practises
 
 Here at NodeNinjas we follow some specific Dev Ops Practises that you should be aware off when contributing to this Open Source Project
 
