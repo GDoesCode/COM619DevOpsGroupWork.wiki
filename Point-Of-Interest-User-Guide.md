@@ -102,3 +102,7 @@ Haven't got a Desktop or a Laptop PC no sweat, all the features and functionalit
 Here is the application working and running on one of our collaborators personal mobile device. All the functionality and features mentioned in this guide work on Mobile/Tablet Smart Devices.
 
 # Developer Guide
+## File Structure
+
+## The main component of the application
+From a development point of view, the application is built upon the 
