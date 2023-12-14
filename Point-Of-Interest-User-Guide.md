@@ -283,7 +283,21 @@ findPOIByRegion(req, res) {
     }
 ```
 As well as this the controller also performs null checking when preparing data for the DAO to make sure no null values are sent through. 
-![Controller2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/47b8906c-8c9b-4ee8-96d5-453b5cd87b28)
+
+```
+reviewPOI(req,res){
+    try{
+        if (this.dao.checkPOIID(req.body.poi_id) == true){
+            if (req.body.review != null){
+                if (req.body.review != ""){
+        const result = this.dao2.reviewPOI(req.body.poi_id,req.body.review)
+        if(result == true){
+        res.status(200).json({success:1})}
+        else{
+            res.status(404).json({error:error})
+        }
+    }
+```
 
 ## POI & Review Data-Access-Object (DAO)
 The DAOs is directly connected to the database as it is used to performed the required SQL queries. Using functions the data is read in from the controller and is added to the queries. These queries are then carried out and the response is recorded. Depending on the result it is sent back to the controller.
