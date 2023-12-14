@@ -36,7 +36,9 @@ async function openApplicationTest(){
 
 openApplicationTest()
 ```
-Here in this code snippet is an automatic integration test that our tester Danny created. It simply opens the application by launching a chrome browser, navigates to our mapping application, the test includes an assertion test that verifies that when Selenium opens the application that it is going to our application link and not a different link , if it does it will display an error message to the console stating that the URL that I 
+Here in this code snippet is an automatic integration test that our tester Danny created. It simply opens the application by launching a chrome browser, it then navigates to our mapping application, the test includes an assertion test that verifies that when Selenium opens the application on the with the chrome browser web driver that it is navigating to our application URL and not a different URL, if it happens to navigate to a different URL that isn't asserted then an error message will be displayed to the console stating that the URL does not match the asserted URL that it was expecting. The test is finalised by displaying a customised success message to the console that the test has passed successfully and closes the browser.
+
+
 
 
 
