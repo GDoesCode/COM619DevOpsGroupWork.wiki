@@ -1,5 +1,7 @@
 For the monitoring of the Mapping Application initially we looked into the use of Grafana and Prometheus through docker, however due to some issues that occurred with using Grafana and Prometheus through docker, we looked for alternative methods to monitor the application, which lead to using an external application for monitoring. Through some research of multiple applications including Site24x7, StatusCake and UptimeRobot. An application called SolarWinds seemed the best option due to it being able to gather the data from the site and then display the data into graphs.
+
 After adding the data of the website to SolarWinds the monitoring application was able to consistently ping the website with five-minute intervals and gather a response and due to us not having the service up at all times it was also able to record errors where the service was down. SolarWinds also provides a health score for the running application, which gave real-time insight to the overall health and performance of the application.
+
 For future development the health score would have allowed us to set up alerts to notify if the real-time performance is declining.  
 ![Health2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/1d33bf68-f309-4b48-8057-9268bc8ce38f)
 ![error rate graph](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/6225df93-6ddf-4c65-95bf-ecf725f7fccc)
