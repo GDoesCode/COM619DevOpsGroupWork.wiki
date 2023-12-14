@@ -116,5 +116,25 @@ As well as handling the database connections the app.mjs file also dealt with au
 On the topic of users, the app.mjs also handles the signing up of new users by reading in the values entered into the form, checking that the password has correctly been entered using a confirm password field and then checking whether the username is available for the user. This is done by searching for the user in the point of interests user table and if a user is found with that name this is fed back to the user asking them to choose another username. If all the values entered are correct the user is added to the database and is informed about the successful registration. 
 ![SignUp](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/5f3c5581-a09a-46ca-b46c-98c5778c556b)
 
-Building on the idea of users, the app.mjs also handles the login functionality 
+Building on the idea of users, the app.mjs also handles the login functionality. It uses the inputted values and checks for them in the database. If a user is found then a session is created using the credentials and whether they are an admin or not is also checked which will then allow the user to perform certain tasks. Partnered up with this we also have the logout functionality which simply clears the session.
+![LoginLogout](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/aff92413-e28a-4f22-934e-c9b0199a73e4)
+
+Lastly, we have the routing segment of the code which handles when a REST call is made and reads the route and routes the call to the right page. We have many routes for example one for the GDPR page which simply calls the GDPR page however the most important one is the POI router which calls the POI Router. 
+
+## POI Router
+The POI router is a separate file that handles the routes when a REST call is made. When a REST call is made a route is added to the URL to determine what task is to be carried out. The router receives this route and forwards the call to the correct controller for the task providing the required values. In our case the routes that pass through here will be certain tasks that must be carried out with the databases. 
+  
+![POIRouter](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/703d99eb-453b-41f7-b1ba-a082d55f40b5)
+
+## POI Controller
+The POI controller receives the REST call from the router with the required data and preps it for the Data Access Object (DAO) to perform the database queries. It separates out the data into individual values and then passes though the data to the correct DAO. In our case we have 2 DAOs: one for the points of interest table and one for the reviews table. The controller passes through the value and also performs error checking when the response is received from the DAO. The result is then sent back to the user.  
+![Controller1](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/1a76f63b-f849-4a66-a007-4a46e17d4916)
+
+As well as this the controller also performs null checking when preparing data for the DAO to make sure no null values are sent through. 
+![Controller2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/47b8906c-8c9b-4ee8-96d5-453b5cd87b28)
+
+## POI & Review Data-Access-Object (DAO)
+The DAOs is directly connected to the database as it is used to performed the required SQL queries. Using functions the data is read in from the controller and is added to the queries. These queries are then carried out and the response is recorded. Depending on the result it is sent back to the controller.
+![DAO](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/0312fc0d-74cc-4b73-936b-0c5f476cc85e)
+
 
