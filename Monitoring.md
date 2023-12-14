@@ -2,7 +2,8 @@ For the monitoring of the Mapping Application initially we looked into the use o
 
 After adding the data of the website to SolarWinds the monitoring application was able to consistently ping the website with five-minute intervals and gather a response and due to us not having the service up at all times it was also able to record errors where the service was down. SolarWinds also provides a health score for the running application, which gave real-time insight to the overall health and performance of the application.
 
-For future development the health score would have allowed us to set up alerts to notify if the real-time performance is declining.  
+For future development the health score would have allowed us to set up alerts to notify if the real-time performance is declining.
+
 ![Health2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/1d33bf68-f309-4b48-8057-9268bc8ce38f)
 ![error rate graph](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/6225df93-6ddf-4c65-95bf-ecf725f7fccc)
 ![Health Graph](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/d97ca08e-2ab2-4d2e-b0ae-7490a1f4a88d)
