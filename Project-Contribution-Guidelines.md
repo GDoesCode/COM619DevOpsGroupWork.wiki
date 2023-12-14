@@ -29,4 +29,22 @@ Some things you should bare in mind before attempting to work on this project.
 9. Our collaborators will review your Pull Request. Make the necessary changes based on the feedback provided by one of the main collaborators to the project.
 
 10. Once approved by one of our main collaborators on this project, you can merge the changes into the main project and have contributed to the project.
+
+### Dev Ops Practises
+
+Here at NodeNinjas we follow some specific Dev Ops Practises that you should be aware off when contributing to this Open Source Project
+
+#### Branches
+We follow the Git flow branching model. The main default branch the Application branch cannot be directly changed or commits pushed to. You must create a new branch and develop all changes on that new branch, make a pull request detailing your changes until it gets accepted before merging into the default Application branch.
+
+#### Contribution Guidelines
+Our current codebase complies with Apache Licence 2.0, ensure that any changes to the codebase or any new source files created by yourself comply with Apache Licence 2.0 since our current codebase is covered by that
+
+### Contact Us
+
+If you have any questions or queries regarding contributing do get in touch with our project manager Danny Agha at [5aghad30@solent.ac.uk](mailto:5aghad30@solent.ac.uk) to discuss regarding your queries or questions.
+
+
+
+
      
