@@ -137,4 +137,17 @@ As well as this the controller also performs null checking when preparing data f
 The DAOs is directly connected to the database as it is used to performed the required SQL queries. Using functions the data is read in from the controller and is added to the queries. These queries are then carried out and the response is recorded. Depending on the result it is sent back to the controller.
 ![DAO](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/0312fc0d-74cc-4b73-936b-0c5f476cc85e)
 
+## Public Folder
+The public folder holds all the user side code including HTML and JavaScript pages as well as folders for uploading images.
+
+### Index HTML & JavaScript Pages
+The Index HTML page is the page that the user sees when they load up the application. It provides a fairly simple face to a complex back-end and provides a user-friendly interface. Within this page we have many containers to hold different items such as a login container that hold the login form and a similar one for the sign up as well. However there is a subtle difference between these two forms as the sign up form is written directly in HTML on the Index.HTML page however, the login form uses react and is written in the JavaScript page which I will mention later. This is so that if a user is logged in they will stay displayed as logged in even if the page is reloaded. As well as this, the HTML page also holds a map container and results container that will hold the retrieved POIs when a search is made.
+
+The Index.js page is a lot more complicated as it controls most of the features of HTML page. This page is made up of various functions; each function performs an individual task and works with other functions when needed. Many of these functions carry out REST calls to the server which are sent to the app.mjs and then routed accordingly as discussed earlier. When a response is received a message is displayed to the user to reflect the response.
+
+### React.js
+The React.js page works closely with the Index pages as it is used to display certain parts of the page such as the map and also is responsible for loading the markers when a region is searched for and displaying them on the map. This page has the ability to call the functions from the Index.js file to perform certain tasks.
+
+### Upload Folders
+One of the functionalities of the app is to upload a photo to the server and to do this the server makes use of two folders: 'tempPics' and 'uploadPics'. When a file is selected and the upload button is clicked, the image is sent to the app.mjs it is temporarily stored in our 'tempPics' folder. Then the ID of the POI is added to the filename to so that the reference can match the POI when it is stored in the database and once this is done, the image is moved to the 'uploadPics' folder and the image reference is saved into the database.
 
