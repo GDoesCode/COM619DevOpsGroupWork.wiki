@@ -7,7 +7,7 @@ After adding the data of the website to SolarWinds the monitoring application wa
 For future development we would hope to implement web actions too ensure the functionality of the service.
 
 ## Images
-Shows the overall health which shows that the application is up and running, also shows the overall availability and whether the ping request was successful and for this instance 27 were successful and 3 were not.
+Shows the overall health, which shows that the application is up and running, also shows the overall availability and whether the ping request was successful and for this instance 27 were successful and 3 were not.
 
 ![Health2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725485/1d33bf68-f309-4b48-8057-9268bc8ce38f)
 
