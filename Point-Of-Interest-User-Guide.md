@@ -266,8 +266,22 @@ poiRouter.post('/review',pController.reviewPOI.bind(pController))
 
 ## POI Controller
 The POI controller receives the REST call from the router with the required data and preps it for the Data Access Object (DAO) to perform the database queries. It separates out the data into individual values and then passes though the data to the correct DAO. In our case we have 2 DAOs: one for the points of interest table and one for the reviews table. The controller passes through the value and also performs error checking when the response is received from the DAO. The result is then sent back to the user.  
-![Controller1](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/1a76f63b-f849-4a66-a007-4a46e17d4916)
 
+```
+findPOIByRegion(req, res) {
+        try {
+            this.dao.findPOIByRegion(req.params.regionName)
+                .then((poi) => {
+                    res.json(poi);
+                })
+                .catch((error) => {
+                    res.status(500).json({ error: error });
+                });
+        } catch (error) {
+            res.status(500).json({ error: error });
+        }
+    }
+```
 As well as this the controller also performs null checking when preparing data for the DAO to make sure no null values are sent through. 
 ![Controller2](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/47b8906c-8c9b-4ee8-96d5-453b5cd87b28)
 
