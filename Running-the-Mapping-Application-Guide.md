@@ -5,7 +5,11 @@
 * [Download XAMPP](https://www.apachefriends.org/download.html)
 * Choice of IDE is up to personal preference but here at NodeNinjas we utilised [Visual Studio Code](https://code.visualstudio.com/download) for development
 ### Running the application
-1. Open Visual Studio Code and clone our repository into a folder
+1. Open Visual Studio Code and clone the repository:
+    - In the terminal run the following command -> git clone https://github.com/GDoesCode/COM619DevOpsGroupWork.git
+2. Change to the newly cloned directory:
+    - cd COM619DevOpsGroupWork
+3. Install all the package dependencies by running the following command in the terminal -> npm install  
 2. Open the XAMPP control panel and click start on both MySQL and Apache
 3. Click the Admin button next to MySQL on the control panel and this will take you to PHPMYADMIN
 
