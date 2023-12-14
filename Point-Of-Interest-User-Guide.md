@@ -254,7 +254,15 @@ Lastly, we have the routing segment of the code which handles when a REST call i
 ## POI Router
 The POI router is a separate file that handles the routes when a REST call is made. When a REST call is made a route is added to the URL to determine what task is to be carried out. The router receives this route and forwards the call to the correct controller for the task providing the required values. In our case the routes that pass through here will be certain tasks that must be carried out with the databases. 
   
-![POIRouter](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/703d99eb-453b-41f7-b1ba-a082d55f40b5)
+```
+poiRouter.get('/region/:regionName', pController.findPOIByRegion.bind(pController));
+poiRouter.post('/create', pController.createPOI.bind(pController))
+poiRouter.post('/edit', pController.editPOI.bind(pController))
+poiRouter.post('/recommend/:id', pController.recommendPOI.bind(pController));
+poiRouter.get('/check/:id',pController.checkPOIID.bind(pController))
+poiRouter.post('/delete/:id',pController.deletePOIById.bind(pController))
+poiRouter.post('/review',pController.reviewPOI.bind(pController))
+```
 
 ## POI Controller
 The POI controller receives the REST call from the router with the required data and preps it for the Data Access Object (DAO) to perform the database queries. It separates out the data into individual values and then passes though the data to the correct DAO. In our case we have 2 DAOs: one for the points of interest table and one for the reviews table. The controller passes through the value and also performs error checking when the response is received from the DAO. The result is then sent back to the user.  
