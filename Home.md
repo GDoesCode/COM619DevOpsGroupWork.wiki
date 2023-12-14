@@ -8,6 +8,7 @@ Within this wiki page there are various documents that will provide information 
 * Important documentation regarding GDPR regulations to protect personal data, Apache Licence information for users that want to contribute to our Open Source Mapping Application.
 * Features and functionality of the Open Source Mapping Application
 * Application's project Kanban workflow
+* Upcoming features coming soon to our Project's Mapping Application
 
 ## Contents
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
