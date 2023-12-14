@@ -172,10 +172,82 @@ app.use((req, res, next) => {
 ```
 
 On the topic of users, the app.mjs also handles the signing up of new users by reading in the values entered into the form, checking that the password has correctly been entered using a confirm password field and then checking whether the username is available for the user. This is done by searching for the user in the point of interests user table and if a user is found with that name this is fed back to the user asking them to choose another username. If all the values entered are correct the user is added to the database and is informed about the successful registration. 
-![SignUp](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/5f3c5581-a09a-46ca-b46c-98c5778c556b)
+
+```
+app.post('/signup', (req, res) => {
+    const { username, password, confirmPassword } = req.body;
+
+    // Check if passwords match
+    if (password !== confirmPassword) {
+        return res.status(400).json({ error: 'Passwords do not match' });
+    }
+
+    // Check if the username is available (not already registered)
+    con.query('SELECT username FROM poi_users WHERE username = ?', [username], function (err, result) {
+        if (err) {
+            console.error(err);
+            return res.status(500).json({ error: 'Server Error' });
+        }
+
+        if (result.length > 0) {
+            return res.status(400).json({ error: 'Username is already in use' });
+        }
+
+        // If everything is okay, insert the new user into the database
+        con.query('INSERT INTO poi_users (username, password,isAdmin) VALUES (?, ?,?)', [username, password,'FALSE'], function (err, result) {
+            if (err) {
+                console.error(err);
+                return res.status(500).json({ error: 'Server Error' });
+            }
+
+            res.status(201).json({ message: 'User registered successfully' });
+        });
+    });
+});
+```
 
 Building on the idea of users, the app.mjs also handles the login functionality. It uses the inputted values and checks for them in the database. If a user is found then a session is created using the credentials and whether they are an admin or not is also checked which will then allow the user to perform certain tasks. Partnered up with this we also have the logout functionality which simply clears the session.
-![LoginLogout](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/aff92413-e28a-4f22-934e-c9b0199a73e4)
+
+```
+app.post('/login', (req, res) => {
+    const t = req.t;
+        con.query('SELECT * FROM poi_users WHERE username=? AND password=?', [req.body.username, req.body.password], function (err, result, fields) {
+            if (err) {
+                console.error(err);
+                res.status(500).json({ error: ("Server Error") });
+                return;
+            }
+
+            if (result.length === 1) {
+                // Store user information in the session
+                req.session.username = { username: req.body.username };
+                console.log(result[0].isAdmin)
+                if(result[0].isAdmin === true || result[0].isAdmin === 1){
+                    req.session.isAdmin = true
+                }
+                res.status(200).json({ "username": req.body.username });
+              } else {
+                res.status(401).json({ error: 'Incorrect Login!' });
+              }
+        });
+    });;
+
+
+app.get('/login', (req, res) => {
+    if(req.session.username != null){
+    res.json({username : req.session.username.username || null})
+    }
+    else{
+        res.json({username : null})
+    }
+});
+
+app.post('/logout', (req, res) => {
+    req.session.username = null
+    req.session.isAdmin = false
+    res.json({ 'success': 1 });
+});
+```
 
 Lastly, we have the routing segment of the code which handles when a REST call is made and reads the route and routes the call to the right page. We have many routes for example one for the GDPR page which simply calls the GDPR page however the most important one is the POI router which calls the POI Router. 
 
