@@ -139,7 +139,37 @@ const con = mysql.createConnection({
 ```
 
 As well as handling the database connections the app.mjs file also dealt with authenticating user access to certain functionalities. For example certain activities such as adding a point of interest was meant to only allow logged in users to do this so we created middleware within the app.mjs file to check the login status of the user. This middleware was then further developed to limit user access to certain functions such as deleting a point of interest which was only meant to be performed by admin users. To do this we added a new column to the table for the users to determine their admin status and then checked this within the middleware.
-![Middleware](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/bc6b5ac9-e90a-4752-b954-aef4c2bfec34)
+
+```
+app.use((req, res, next) => {
+    // Allow access to signup and non-POST/DELETE requests
+    if (req.path === '/signup' && req.method === 'POST') {
+        next();
+    } else if (["POST", "DELETE"].indexOf(req.method) == -1) {
+        console.log('Not a POST/DELETE, allowing access');
+        next();
+    } else {
+        // Check if user is logged in
+        if (req.session.username) {
+            // Check if user is an admin
+            if (req.session.isAdmin) {
+                console.log('User is an Admin');
+                next();
+            } else {
+                if (req.path.startsWith('/poi/delete/') || req.path.startsWith('/poi/edit/')) {
+                    res.status(401).json({ error: "User is not an admin. Access denied." });
+                    console.log("User is not an admin. Access denied.")
+                } else {
+                    // Allow access for non-admin users to other POST/DELETE requests
+                    next();
+                }
+            }
+        } else {
+            res.status(401).json({ error: "You're not logged in. Go away!" });
+        }
+    }
+});
+```
 
 On the topic of users, the app.mjs also handles the signing up of new users by reading in the values entered into the form, checking that the password has correctly been entered using a confirm password field and then checking whether the username is available for the user. This is done by searching for the user in the point of interests user table and if a user is found with that name this is fed back to the user asking them to choose another username. If all the values entered are correct the user is added to the database and is informed about the successful registration. 
 ![SignUp](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552593/5f3c5581-a09a-46ca-b46c-98c5778c556b)
