@@ -264,4 +264,7 @@ Here are all the Selenium Tests that our Software Tester Danny wrote to test our
 
 To test that our features and functionality were working correctly on a Mobile Device we implemented UAT Testing the application on our personal devices, we either documented or informed the team with any issues or errors that have cropped up when testing.
 
+https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/a2afc62e-5cef-4f53-9ddb-53160c171bd0
+
+Here is a quick demo of some UAT tests that Danny performed on his personal device.
 
