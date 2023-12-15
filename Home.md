@@ -18,7 +18,7 @@ Within this wiki page there are various documents that will provide information 
 * [Project Contribution Guidelines](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Contribution-Guidelines)
 * [Project Workflow and Collaboration](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Project-Workflow-and-Collaboration)
 * [Running the application guide](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Running-the-Mapping-Application-Guide)
-* [Testing](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Testing)
+* [Testing the Mapping Application with Selenium](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Testing-the-Mapping-Application-with-Selenium)
 
 
 ## Feature List & Feature Information
