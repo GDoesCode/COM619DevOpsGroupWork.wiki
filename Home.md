@@ -10,6 +10,10 @@ Within this wiki page there are various documents that will provide information 
 * Application's project Kanban workflow
 * Upcoming features coming soon to our Project's Mapping Application
 
+## Mapping Application Link 
+
+[Click here to view our Mapping Application](https://opennms1uksouthcloudazureapp.brazilsouth.cloudapp.azure.com:8080)
+
 ## Contents
 * [Contribution Apache Licence](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Contribution-Apache-Licence)
 * [Development Technologies](https://github.com/GDoesCode/COM619DevOpsGroupWork/wiki/Development-Technologies)
