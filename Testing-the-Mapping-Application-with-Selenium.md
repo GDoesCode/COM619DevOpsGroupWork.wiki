@@ -38,8 +38,56 @@ openApplicationTest()
 ```
 Here in this code snippet is an automatic integration test that our tester Danny created. It simply opens the application by launching a chrome browser, it then navigates to our mapping application, the test includes an assertion test that verifies that when Selenium opens the application on the with the chrome browser web driver that it is navigating to our application URL and not a different URL, if it happens to navigate to a different URL that isn't asserted then an error message will be displayed to the console stating that the URL does not match the asserted URL that it was expecting. The test is finalised by displaying a customised success message to the console that the test has passed successfully and closes the browser.
 
-The integration 
+```
 
+const {Builder, By, Key} = require("selenium-webdriver");
+const chrome = require("selenium-webdriver/chrome");
+const assert = require('assert');
+
+async function signInTest(){
+    // Setting Google Chrome driver options to ignore the SSL certificates when opening the application
+    const options = new chrome.Options()
+    options.addArguments('--ignore-certificate-errors');
+
+    // Launch the browser
+    let driver = await new Builder().forBrowser("chrome").setChromeOptions(options).build();
+
+    // Navigate to our mapping application
+    await driver.get("https://opennms1uksouthcloudazureapp.brazilsouth.cloudapp.azure.com:8080/")
+
+    // Adding a delay of 5 seconds so that the application is fully loaded to allow a successfull 
+    // interaction between selenium webdriver and the mapping web application
+    await driver.sleep(5000);
+
+    // Input Username to sign in to the mapping application
+    await driver.findElement(By.id("username")).sendKeys("tim");
+
+    // Input Password to sign in into the mapping application
+    await driver.findElement(By.id("password")).sendKeys("tim123");
+
+    // Click the sign in button to sign into the mapping application with the username and password mentioned above.
+    await driver.findElement(By.id("login")).click();
+
+    // Assertion test in place to make sure we visit the right url which is our hosted application
+    const actualUrl = await driver.getCurrentUrl();
+    const expectedUrl = 'https://opennms1uksouthcloudazureapp.brazilsouth.cloudapp.azure.com:8080/';
+    assert.strictEqual(actualUrl, expectedUrl, 'URL does not match expected value');
+
+    // Adding a delay of 10 seconds since it kept on closing too fast to see the automation teesting
+    await driver.sleep(10000);
+
+    // If the test is successfull in signing in on the mapping application return a log success message into the console.
+    console.log("Sign In test has passed successfully");
+
+    // Close the browser to complete the test
+    await driver.quit();
+    
+}
+
+signInTest()
+
+```
+Here is a key UI test that Danny has created which uses Selenium to interact with elements on our mapping application site to test our sign in functionality. As you can see in `await driver.findElement`
 
 
 
