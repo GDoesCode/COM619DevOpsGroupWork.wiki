@@ -87,7 +87,7 @@ async function signInTest(){
 signInTest()
 
 ```
-Here is a key UI test that Danny has created which uses Selenium to interact with elements on our mapping application site to test our sign in functionality. As you can see in `await driver.findElement`
+Here is a key UI test that Danny has created which uses Selenium to interact with elements on our mapping application site to test our sign in functionality. As you can see in `await driver.findElement` it finds and interacts with that 
 
 
 
