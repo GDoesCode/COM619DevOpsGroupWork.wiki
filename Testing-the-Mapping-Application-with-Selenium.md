@@ -134,7 +134,7 @@ async function signUpTest(){
 
 }
 ```
-Test that was created to test the signing up functionality.
+Test that was created to test the signing up functionality of our application.
 
 
 
