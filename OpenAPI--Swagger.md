@@ -2,7 +2,7 @@ Swagger UI is a tool that simplifies the visualization and interaction with APIs
 
 For OpenAPI/ Swagger I have tried many different approaches including the use of yaml files, using pre-made code from official swagger documentation, closely converting the week 5 Java repository and looking online for all different types of ways to implement the API to swagger, but no method I have tried has been successful. I have created a URL to access the Swagger UI page, there is basic authentication in place, including a username and password required to access trying the API requests.
 
-##Images
+## Images
 The error that is blocking me from completing this requirement is not being able to fetch the information from the database as shown below:
 ![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725292/c8361f03-7997-4619-8442-53f72f5ffaf0)
 
