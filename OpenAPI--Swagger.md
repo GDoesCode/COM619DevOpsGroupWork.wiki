@@ -4,6 +4,7 @@ For OpenAPI/ Swagger I have tried many different approaches including the use of
 
 ## Images
 The error that is blocking me from completing this requirement is not being able to fetch the information from the database as shown below:
+
 ![image](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91725292/c8361f03-7997-4619-8442-53f72f5ffaf0)
 
 I have set up the swagger.mjs file so that it will access any APIs in the routes folder in the repository to allow future additions to be included with less code to change.
