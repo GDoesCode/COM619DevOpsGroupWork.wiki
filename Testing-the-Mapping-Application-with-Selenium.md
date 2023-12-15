@@ -254,4 +254,6 @@ addPOITest()
 ```
 UI Test that was created to test adding a new Point Of Interest by using Selenium to interact with UI elements which in this case was text boxes to fill in text for the Point Of Interest details and buttons to press on the map and to create a new POI.
 
+Both the Find By Region Test and the Add a Point Of Interest Test utilise the Sign In Test as I wanted to test these functionality whilst signed in as a user. 
+
 
