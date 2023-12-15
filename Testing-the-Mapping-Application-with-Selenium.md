@@ -259,3 +259,9 @@ Both the Find By Region Test and the Add a Point Of Interest Test utilise the Si
 ![Tests](https://github.com/GDoesCode/COM619DevOpsGroupWork/assets/91552769/764d83c4-de72-4fb8-9656-f782585660fb)
 
 Here are all the Selenium Tests that our Software Tester Danny wrote to test our Mapping Application.
+
+### Mobile UAT Testing
+
+To test that our features and functionality were working correctly on a Mobile Device we implemented UAT Testing the application on our personal devices, we either documented or informed the team with any issues or errors that have cropped up when testing.
+
+
