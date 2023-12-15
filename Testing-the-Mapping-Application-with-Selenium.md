@@ -2,6 +2,8 @@ For testing the Mapping Application functionality and features we had the choice
 
 We decided to utilise Selenium for our testing due to two factors, the first factor is the community and resources that are all over the internet regarding Selenium compared to Cypress which provided a rich ecosystem of resources and documentation to assist us when writing out tests to test our Mapping Application, the other factor is the ability to utilise Selenium IDE which is a browser extension application that can be installed on most popular browsers and has the ability to record tests and exports those tests in JavaScript to help assist our testers when writing tests for our application, we used Selenium IDE to assist in some aspects of writing our tests for our application, however there was a preference to manually write the majority of our Selenium tests with Selenium Web Driver, as Selenium Web Driver performs better when handling advanced interactions off our application such as handling our SSL Certification on our application and the ability to write assertion tests to simply verify a statement such as is the user visiting the right URL when running the application if not throw an error into the console if it fails the assertion tests, alongside that Selenium Web Driver is far more customisable over Selenium IDE which allowed our testers to write console commands that outputted to the console verifying to the tester that a specific test has been passed and is finished.
 
+#### Open Application Integration Test 
+
 ```
 const {Builder} = require("selenium-webdriver");
 const chrome = require("selenium-webdriver/chrome");
@@ -38,8 +40,8 @@ openApplicationTest()
 ```
 Here in this code snippet is an automatic integration test that our tester Danny created. It simply opens the application by launching a chrome browser, it then navigates to our mapping application, the test includes an assertion test that verifies that when Selenium opens the application on the with the chrome browser web driver that it is navigating to our application URL and not a different URL, if it happens to navigate to a different URL that isn't asserted then an error message will be displayed to the console stating that the URL does not match the asserted URL that it was expecting. The test is finalised by displaying a customised success message to the console that the test has passed successfully and closes the browser.
 
+#### UI Test Sign In Test
 ```
-
 const {Builder, By, Key} = require("selenium-webdriver");
 const chrome = require("selenium-webdriver/chrome");
 const assert = require('assert');
@@ -87,7 +89,9 @@ async function signInTest(){
 signInTest()
 
 ```
-Here is a key UI test that Danny has created which uses Selenium to interact with elements on our mapping application site to test our sign in functionality. As you can see in `await driver.findElement` it finds and interacts with that 
+Here is a crucial UI test that Danny has created which tests the signing in functionality off our application, in the code snippet Selenium is used to interact with specific elements on our mapping application to test the sign in functionality. As you can see in `await driver.findElement` function, Selenium finds and interacts with specific UI elements automatically within this UI test.
+
+
 
 
 
