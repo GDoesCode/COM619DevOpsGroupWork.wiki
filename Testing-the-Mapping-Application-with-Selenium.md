@@ -89,7 +89,7 @@ async function signInTest(){
 signInTest()
 
 ```
-Here is a crucial UI test that Danny has created which tests the signing in functionality off our application, in the code snippet Selenium is used to interact with specific elements on our mapping application to test the sign in functionality. As you can see in `await driver.findElement` function, Selenium finds and interacts with specific UI elements automatically within this UI test.
+Here is a crucial UI test that Danny has created which tests the signing in functionality off our application, in the code snippet above Selenium is used to interact with specific elements on our mapping application to test the signing in functionality. As you can see in the `await driver.findElement` function, Selenium finds and interacts with specific UI elements by an ID and interacts with them to run this test automatically.
 
 
 
